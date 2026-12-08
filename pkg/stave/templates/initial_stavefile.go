@@ -10,7 +10,8 @@ import (
 	"os"
 	"os/exec"
 
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
+
 	"github.com/yaklabco/stave/pkg/st" // st contains helpful utility functions, like Deps
 	"github.com/yaklabco/stave/pkg/stave/prettylog"
 )

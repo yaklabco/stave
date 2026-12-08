@@ -19,7 +19,7 @@ import (
 	"syscall"
 	"time"
 
-	cblog "github.com/charmbracelet/log"
+	cblog "charm.land/log/v2"
 	"github.com/samber/lo"
 
 	"github.com/yaklabco/stave/cmd/stave/version"

@@ -21,7 +21,7 @@ import (
 	"time"
 
 	"charm.land/lipgloss/v2"
-	"github.com/charmbracelet/log"
+	"charm.land/log/v2"
 	"github.com/davecgh/go-spew/spew"
 	"github.com/samber/lo"
 	"golang.org/x/sync/errgroup"
