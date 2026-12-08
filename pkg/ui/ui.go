@@ -4,8 +4,8 @@ import (
 	"os"
 	"strings"
 
+	"charm.land/fang/v2"
 	"charm.land/lipgloss/v2"
-	"github.com/charmbracelet/fang"
 )
 
 // GetFangScheme returns the same light/dark-aware color scheme fang uses.

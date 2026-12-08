@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/charmbracelet/fang"
+	"charm.land/fang/v2"
+	"github.com/spf13/cobra"
+
 	"github.com/yaklabco/stave/cmd/stave/version"
 	"github.com/yaklabco/stave/pkg/st"
 	"github.com/yaklabco/stave/pkg/stave"
-
-	"github.com/spf13/cobra"
 )
 
 const (
