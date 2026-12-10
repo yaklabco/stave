@@ -31,9 +31,9 @@ const _Color_name = "BlackRedGreenYellowBlueMagentaCyanWhiteBrightBlackBrightRed
 var _Color_index = [...]uint8{0, 5, 8, 13, 19, 23, 30, 34, 39, 50, 59, 70, 82, 92, 105, 115, 126}
 
 func (i Color) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_Color_index)-1 {
+	if i < 0 || i > 15 {
 		return "Color(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _Color_name[_Color_index[idx]:_Color_index[idx+1]]
 }
