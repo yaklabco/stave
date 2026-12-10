@@ -108,7 +108,9 @@ func Sort[T interface{ TopoSortable }](items []T, ignoreMissingDeps bool) ([]T, 
 		}
 		sort.Strings(remaining)
 
-		return nil, fmt.Errorf("%w: cycle among nodes: %v", ErrCircularDependency, remaining)
+		if len(remaining) > 0 {
+			return nil, fmt.Errorf("%w: cycle among nodes: %v", ErrCircularDependency, remaining)
+		}
 	}
 
 	return result, nil

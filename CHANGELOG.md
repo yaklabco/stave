@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.14] - 2026-12-10
+
+### Fixed
+
+- Cycle-detector in toposort now ignores leftover nodes with `0`-degree rank (i.e., fully unreachable nodes).
+
 ## [0.17.13] - 2026-12-08
 
 ### Changed
@@ -854,7 +860,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added parallelism-by-default to use of Go tools from inside Stave.
 - Parallelized tests where possible, including locking mechanism to prevent parallel tests in same `testdata/(xyz/)` subdir.
 
-[unreleased]: https://github.com/yaklabco/stave/compare/v0.17.13...HEAD
+[unreleased]: https://github.com/yaklabco/stave/compare/v0.17.14...HEAD
+[0.17.14]: https://github.com/yaklabco/stave/compare/v0.17.13...v0.17.14
 [0.17.13]: https://github.com/yaklabco/stave/compare/v0.17.12...v0.17.13
 [0.17.12]: https://github.com/yaklabco/stave/compare/v0.17.11...v0.17.12
 [0.17.11]: https://github.com/yaklabco/stave/compare/v0.17.10...v0.17.11
