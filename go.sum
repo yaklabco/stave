@@ -135,8 +135,8 @@ github.com/subosito/gotenv v1.6.0 h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8
 github.com/subosito/gotenv v1.6.0/go.mod h1:Dk4QP5c2W3ibzajGcXpNraDfq2IrhjMIvMSWPKKo0FU=
 github.com/xo/terminfo v1.3.1 h1:4ZwPCuu4PEFw0PkNp3Hv/x3gqvgLCzYhurszsj101cM=
 github.com/xo/terminfo v1.3.1/go.mod h1:lGzkSo8Fe7IRh/w+Gqz7n5mDog4FVXCj3gy/DYTBqio=
-github.com/yaklabco/direnv/v2 v2.38.2-0.20261208180856-52e7f8779ccd h1:bzYxox2e4ZVQhTay6jitgpo4nRl30t/3W3Ofcu8dN+0=
-github.com/yaklabco/direnv/v2 v2.38.2-0.20261208180856-52e7f8779ccd/go.mod h1:/micaHmWgfbGrYni4u9y7s9ddJe37GIXZDJ6RBPbLqc=
+github.com/yaklabco/direnv/v2 v2.38.2-0.20261211140104-dd0e0a2dae5e h1:IZ+NsilrEpQBdkWNIcerPd9MSKpL1Ve3iTh15Om2CeM=
+github.com/yaklabco/direnv/v2 v2.38.2-0.20261211140104-dd0e0a2dae5e/go.mod h1:D6RY8/m/aWO1pIpWPHE54NNBEK7Le1FbG83c1P16zMI=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
 go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=

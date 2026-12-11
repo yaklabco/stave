@@ -18,7 +18,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/yaklabco/direnv/v2 v2.38.2-0.20261208180856-52e7f8779ccd
+	github.com/yaklabco/direnv/v2 v2.38.2-0.20261211140104-dd0e0a2dae5e
 	golang.org/x/sync v0.25.0
 	golang.org/x/tools v0.54.0
 )
