@@ -38,7 +38,11 @@ go install github.com/yaklabco/stave@latest
 
 ```shell
 brew tap yaklabco/tap
+brew trust yaklabco/tap
 brew install stave
+
+# later updates
+brew update stave
 ```
 
 ### Building & installing from source
